@@ -43,6 +43,6 @@
 
 ## Быстрые ссылки на Wiki
 
-- [Правила игроков](https://github.com/Errnick-code/Errnicraft.wiki.git)  
+- [Правила игроков](Поавила)  
 - [Техническая часть](https://t.me/+Hp8MDS9KN-RhYmYy)  
 - [Чат и Telegram](https://t.me/+Hp8MDS9KN-RhYmYy)
