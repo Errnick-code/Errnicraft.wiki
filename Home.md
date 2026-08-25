@@ -27,8 +27,8 @@
 | Мод | Что делает |
 |---|---|
 | **Errnicraft Core** | Вайтлист через ТГ-бота `@Errnicraft_bot` + оболочка клиента |
-| **Chat Remasteredd** | Улучшение чата фото и ответы прямо в чате |
-| **tgphotobridge ** | Фото из ТГ в игру без потери качества |
+| **Chat Remastered** | Улучшение чата фото и ответы прямо в чате |
+| **tgphotobridge** | Фото из ТГ в игру без потери качества |
 | **netkeeper / seam-xp-fixer / pose-stack-fixer** | Фиксы от падений и багов на сервере |
 | **clientsync** | Авто-установка сборки по адресу `modpack.errnicraft.ru` |
 
