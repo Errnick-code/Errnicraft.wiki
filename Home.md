@@ -36,7 +36,7 @@
 
 ## Основная информация
 
-- **Версия:** Minecraft **26.1.2** + Fabric Loader **0.19.3**
+- **Версия:** Minecraft **26.1.2** + Fabric Loader **0.20.1**
 - **Java:** **JDK 25** — https://www.oracle.com/java/technologies/downloads/#jdk25
 - **IP:** `d6.rustix.me:26529` (зеркало `mc.errnicraft.ru`)
 - **Сборка:** из закрепа `t.me/Errnicraft_chat` тема **Гайды** #555577 → `clientsync` + `fabric-api`
