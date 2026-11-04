@@ -60,7 +60,7 @@
 
 ## 04 · Правила сервера
 
-Перед началом игры ознакомься с полными [правилами ERRNICRAFT](https://github.com/Errnick-code/Errnicraft/wiki).
+Перед началом игры ознакомься с полными [правилами ERRNICRAFT](https://github.com/Errnick-code/Errnicraft/wiki/2.-%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0).
 
 **Основные требования:**
 
