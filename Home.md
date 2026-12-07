@@ -19,7 +19,7 @@
 ## 02 · Поддерживаемые лаунчеры
 
 > ⚠️ **Не поддерживаются, помощь по ним не оказывается:**  
-> TLauncher, KLauncher, ZLauncher, Milida Launcher, стандартный Minecraft Launcher, LunarClient и подобные клиенты.
+> TLauncher, KLauncher, ZLauncher, Millida Launcher, стандартный Minecraft Launcher, LunarClient и подобные клиенты.
 
 ### ⭐ Рекомендуемые
 
