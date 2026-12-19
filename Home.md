@@ -25,6 +25,7 @@
 
 | Лаунчер | Для кого | Ссылка |
 |:---|:---|:---|
+| **ERRNICRAFT Launcher** (официальный) | Microsoft и офлайн-аккаунты | [GitHub-релизы](https://github.com/Errnick-code/errnicraft-launcher/releases) |
 | **ModLEX** (форк Modrinth App) | Пиратка + лицензия | [gussiak.github.io](https://gussiak.github.io/) |
 
 ### Остальные поддерживаемые
